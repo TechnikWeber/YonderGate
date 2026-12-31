@@ -17,7 +17,7 @@
     "screenshots": "node scripts/screenshots.mjs"
   },
   "devDependencies": {
-    "@types/node": "^26.2.0",
+    "@types/node": "^26.6.12",
     "concurrently": "^9.2.5",
     "typescript": "^5.9.3"
   },
