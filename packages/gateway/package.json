@@ -17,7 +17,7 @@
     "i2c-bus": "^5.2.3"
   },
   "devDependencies": {
-    "tsx": "^4.23.16"
+    "tsx": "^4.23.17"
   },
   "license": "AGPL-3.0-or-later",
   "author": "Philipp Weber"
